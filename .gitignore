@@ -1,0 +1,17 @@
+# Private Fotos, Videos und Screenshots im Hauptordner (Bilder fuer die README liegen in doku/)
+/*.jpg
+/*.jpeg
+/*.heic
+/*.png
+/*.mp4
+/*.mov
+
+# Erzeugte Dateien
+/programm/
+bin/
+obj/
+
+# Werkzeuge
+.vs/
+.vscode/
+.claude/

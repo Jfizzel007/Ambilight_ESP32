@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000" font-family="Segoe UI, Arial, sans-serif" fill="#1b2430">
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8a5a00"/></marker>
+  </defs>
+  <rect width="1500" height="1000" fill="#f4f6f8"/>
+  <text x="50" y="52" font-size="32" font-weight="700">Anschlussplan Ambilight</text>
+  <text x="50" y="80" font-size="18" fill="#52606d">Beim Anschließen ist das Netzteil abgezogen. Die Nummern sind die Reihenfolge.</text>
+
+  <!-- Monitor von vorne -->
+  <rect x="60" y="120" width="500" height="290" rx="10" fill="#1f2933"/>
+  <rect x="84" y="144" width="452" height="242" rx="4" fill="#f4f6f8"/>
+  <g stroke="#e0a030" stroke-width="10" fill="none"><path d="M548 194V132H72V398H548V210"/></g>
+  <g stroke="#8a5a00" stroke-width="3" fill="none" marker-end="url(#pfeil)">
+    <path d="M400 162H220"/><path d="M102 205V320"/><path d="M220 368H400"/><path d="M518 320V215"/>
+  </g>
+  <text x="310" y="245" font-size="24" font-weight="700" text-anchor="middle">Monitor</text>
+  <text x="310" y="275" font-size="18" text-anchor="middle">von VORNE gesehen</text>
+  <text x="310" y="302" font-size="17" text-anchor="middle" fill="#52606d">Pfeile = Richtung des LED-Streifens</text>
+
+  <!-- Kabel vom Streifen zum Stecker -->
+  <g fill="none" stroke-linejoin="round">
+    <path d="M553 150H700" stroke="#d62839" stroke-width="7"/>
+    <path d="M553 166H700" stroke="#1a936f" stroke-width="7"/>
+    <path d="M553 182H700" stroke="#3b4754" stroke-width="9"/><path d="M553 182H700" stroke="#ffffff" stroke-width="5"/>
+  </g>
+  <text x="645" y="112" font-size="17" text-anchor="middle">Anfang des Streifens</text>
+
+  <!-- Draehte hinter dem Stecker -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="butt">
+    <path d="M722 200V620H640" stroke="#d62839" stroke-width="7"/>
+    <path d="M750 200V662H640" stroke="#3b4754" stroke-width="9"/><path d="M750 200V662H640" stroke="#ffffff" stroke-width="5"/>
+    <path d="M795 200V650H925" stroke="#1a936f" stroke-width="7"/>
+    <path d="M828 200V598H925" stroke="#3b4754" stroke-width="9"/><path d="M828 200V598H925" stroke="#ffffff" stroke-width="5"/>
+    <path d="M860 166H950" stroke="#d62839" stroke-width="7"/>
+    <path d="M1035 598H1172" stroke="#3b4754" stroke-width="9"/><path d="M1035 598H1172" stroke="#ffffff" stroke-width="5"/>
+    <path d="M1035 650H1100V624H1172" stroke="#1a936f" stroke-width="7"/>
+  </g>
+
+  <!-- Stecker -->
+  <rect x="700" y="132" width="160" height="70" rx="8" fill="#2b3440"/>
+  <text x="780" y="173" font-size="18" fill="#ffffff" text-anchor="middle">3-poliger Stecker</text>
+
+  <!-- 1: loser roter Draht -->
+  <rect x="940" y="152" width="46" height="28" rx="5" fill="#f2c94c" stroke="#8a5a00" stroke-width="2"/>
+  <circle cx="1016" cy="166" r="17" fill="#d62839"/><text x="1016" y="173" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="1044" y="162" font-size="19" font-weight="700">Loser roter Draht: Ende abkleben</text>
+  <text x="1044" y="186" font-size="17" fill="#52606d">Führt 5 V. Nirgends anschließen!</text>
+
+  <!-- Luesterklemme -->
+  <rect x="925" y="570" width="110" height="108" rx="8" fill="#ffffff" stroke="#7b8794" stroke-width="3"/>
+  <path d="M925 624H1035" stroke="#cbd2d9" stroke-width="2"/>
+  <g fill="#cbd2d9" stroke="#7b8794" stroke-width="2"><circle cx="955" cy="598" r="11"/><circle cx="1005" cy="598" r="11"/><circle cx="955" cy="650" r="11"/><circle cx="1005" cy="650" r="11"/></g>
+  <text x="980" y="704" font-size="18" text-anchor="middle">Schraubklemme</text>
+
+  <!-- 2 und 3 -->
+  <circle cx="1078" cy="566" r="17" fill="#d62839"/><text x="1078" y="573" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="1095" y="508" font-size="19" font-weight="700" text-anchor="end">Weiß an GND</text>
+  <text x="1095" y="532" font-size="17" fill="#52606d" text-anchor="end">Masse, wird immer gebraucht</text>
+  <circle cx="1078" cy="682" r="17" fill="#d62839"/><text x="1078" y="689" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="1095" y="738" font-size="19" font-weight="700" text-anchor="end">Grün an G13</text>
+  <text x="1095" y="762" font-size="17" fill="#52606d" text-anchor="end">Datenleitung</text>
+
+  <!-- Hohlbuchse und Netzteil -->
+  <rect x="520" y="600" width="80" height="82" rx="8" fill="#2b3440"/>
+  <rect x="600" y="600" width="40" height="82" fill="#3aa76d"/>
+  <text x="620" y="628" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">+</text>
+  <text x="620" y="669" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+  <text x="580" y="708" font-size="18" text-anchor="middle">Runde Buchse</text>
+  <text x="580" y="731" font-size="17" fill="#52606d" text-anchor="middle">Rot an +, Weiß an −</text>
+  <path d="M340 641H450" stroke="#2b3440" stroke-width="9"/><rect x="446" y="630" width="42" height="22" rx="4" fill="#7b8794"/>
+  <path d="M492 641H514" stroke="#7b8794" stroke-width="3" stroke-dasharray="5 5"/>
+  <rect x="90" y="590" width="250" height="102" rx="10" fill="#ffffff" stroke="#2b3440" stroke-width="3"/>
+  <text x="215" y="634" font-size="22" font-weight="700" text-anchor="middle">Netzteil</text>
+  <text x="215" y="664" font-size="19" text-anchor="middle">5 V, 3 A</text>
+  <circle cx="467" cy="600" r="17" fill="#d62839"/><text x="467" y="607" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="467" y="568" font-size="19" font-weight="700" text-anchor="middle">Erst ganz zum Schluss einstecken</text>
+
+  <!-- ESP32 -->
+  <rect x="1172" y="232" width="220" height="526" rx="10" fill="#1f2933"/>
+  <rect x="1222" y="246" width="140" height="150" rx="4" fill="#9aa5b1"/>
+  <text x="1292" y="328" font-size="24" font-weight="700" text-anchor="middle">ESP32</text>
+  <g font-size="15" fill="#aab4bf">
+    <g fill="#c9a227"><circle cx="1184" cy="260" r="6"/><circle cx="1184" cy="286" r="6"/><circle cx="1184" cy="312" r="6"/><circle cx="1184" cy="338" r="6"/><circle cx="1184" cy="364" r="6"/><circle cx="1184" cy="390" r="6"/><circle cx="1184" cy="416" r="6"/><circle cx="1184" cy="442" r="6"/><circle cx="1184" cy="468" r="6"/><circle cx="1184" cy="494" r="6"/><circle cx="1184" cy="520" r="6"/><circle cx="1184" cy="546" r="6"/><circle cx="1184" cy="572" r="6"/><circle cx="1184" cy="598" r="6"/><circle cx="1184" cy="624" r="6"/><circle cx="1184" cy="650" r="6"/><circle cx="1184" cy="676" r="6"/><circle cx="1184" cy="702" r="6"/><circle cx="1184" cy="728" r="6"/></g>
+    <text x="1198" y="421">G32</text><text x="1198" y="447">G33</text><text x="1198" y="473">G25</text><text x="1198" y="499">G26</text><text x="1198" y="525">G27</text><text x="1198" y="551">G14</text><text x="1198" y="577">G12</text>
+    <text x="1198" y="655">SD2</text><text x="1198" y="681">SD3</text><text x="1198" y="707">CMD</text><text x="1198" y="733">5V</text>
+  </g>
+  <rect x="1194" y="586" width="54" height="24" rx="4" fill="#ffffff"/><text x="1221" y="604" font-size="17" font-weight="700" text-anchor="middle">GND</text>
+  <rect x="1194" y="612" width="54" height="24" rx="4" fill="#1a936f"/><text x="1221" y="630" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">G13</text>
+  <path d="M1238 692L1252 738M1252 692L1238 738" stroke="#ff6b6b" stroke-width="3"/>
+  <text x="1262" y="712" font-size="15" fill="#ffb3b3">diese beiden</text><text x="1262" y="730" font-size="15" fill="#ffb3b3">nicht benutzen</text>
+  <rect x="1252" y="746" width="62" height="28" rx="3" fill="#cbd2d9" stroke="#7b8794" stroke-width="2"/>
+  <text x="1412" y="470" font-size="17" fill="#52606d" transform="rotate(90 1412 470)" text-anchor="middle">Bauteile zu dir, USB-Buchse unten</text>
+
+  <!-- PC -->
+  <path d="M1283 774V850" stroke="#2b3440" stroke-width="9"/>
+  <text x="1300" y="818" font-size="17">USB-Datenkabel</text>
+  <rect x="1183" y="850" width="200" height="66" rx="10" fill="#ffffff" stroke="#2b3440" stroke-width="3"/>
+  <text x="1283" y="891" font-size="22" font-weight="700" text-anchor="middle">PC</text>
+
+  <!-- Legende -->
+  <g transform="translate(90 820)" font-size="18">
+    <text font-size="19" font-weight="700">Drahtfarben</text>
+    <path d="M0 26H60" stroke="#d62839" stroke-width="7"/><text x="76" y="32">Rot = 5 V (Strom)</text>
+    <path d="M0 56H60" stroke="#3b4754" stroke-width="9"/><path d="M1 56H59" stroke="#ffffff" stroke-width="5"/><text x="76" y="62">Weiß = GND (Masse)</text>
+    <path d="M0 86H60" stroke="#1a936f" stroke-width="7"/><text x="76" y="92">Grün = Daten</text>
+  </g>
+  <g transform="translate(400 820)" font-size="18">
+    <text font-size="19" font-weight="700">Wichtig</text>
+    <text y="32">Rot kommt nie an den ESP32. Den Strom bekommt er über USB.</text>
+    <text y="62">Nimm das GND zwischen G12 und G13. Der Pin CMD kann auf dem</text>
+    <text y="86">Board auch mit GND beschriftet sein, ist aber keine Masse.</text>
+  </g>
+</svg>

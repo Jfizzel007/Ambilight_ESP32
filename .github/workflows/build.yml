@@ -1,0 +1,34 @@
+name: Build und Test
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  app:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - name: Farbtest
+        run: dotnet run --project tests/Farbtest
+      - name: App bauen
+        run: dotnet publish app/Ambilight -c Release -o programm
+
+  firmware:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: arduino/setup-arduino-cli@v2
+      - name: ESP32-Paket installieren
+        run: |
+          arduino-cli config init
+          arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.13
+      - name: Firmware übersetzen
+        run: arduino-cli compile --fqbn esp32:esp32:esp32 --warnings all firmware/ambilight_esp32

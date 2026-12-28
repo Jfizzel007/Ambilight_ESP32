@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000" font-family="Segoe UI, Arial, sans-serif" fill="#1b2430">
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8a5a00"/></marker>
+    <marker id="hell" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ffffff"/></marker>
+  </defs>
+  <rect width="1500" height="1000" fill="#f4f6f8"/>
+  <text x="50" y="52" font-size="32" font-weight="700">LED-Streifen am Monitor</text>
+  <text x="50" y="80" font-size="18" fill="#52606d">Vier Stücke, an drei Ecken verlötet. Von hinten gesehen beginnt der Streifen oben links und läuft im Uhrzeigersinn.</text>
+
+  <!-- Rueckseite des Monitors -->
+  <rect x="250" y="170" width="700" height="430" rx="12" fill="#d5dce3" stroke="#2b3440" stroke-width="3"/>
+  <text x="600" y="368" font-size="26" font-weight="700" text-anchor="middle">Monitor</text>
+  <text x="600" y="399" font-size="19" text-anchor="middle">von HINTEN gesehen</text>
+  <text x="600" y="427" font-size="17" text-anchor="middle" fill="#52606d">Pfeile = Laufrichtung der Daten</text>
+  <g fill="#1f2933"><rect x="310" y="182" width="580" height="26"/><rect x="912" y="230" width="26" height="310"/><rect x="310" y="562" width="580" height="26"/><rect x="262" y="230" width="26" height="310"/></g>
+  <g fill="#ffffff"><rect x="313.1" y="191.0" width="8" height="8"/><rect x="327.2" y="191.0" width="8" height="8"/><rect x="341.4" y="191.0" width="8" height="8"/><rect x="355.5" y="191.0" width="8" height="8"/><rect x="369.7" y="191.0" width="8" height="8"/><rect x="383.8" y="191.0" width="8" height="8"/><rect x="398.0" y="191.0" width="8" height="8"/><rect x="412.1" y="191.0" width="8" height="8"/><rect x="426.2" y="191.0" width="8" height="8"/><rect x="440.4" y="191.0" width="8" height="8"/><rect x="454.5" y="191.0" width="8" height="8"/><rect x="468.7" y="191.0" width="8" height="8"/><rect x="482.8" y="191.0" width="8" height="8"/><rect x="497.0" y="191.0" width="8" height="8"/><rect x="511.1" y="191.0" width="8" height="8"/><rect x="525.3" y="191.0" width="8" height="8"/><rect x="539.4" y="191.0" width="8" height="8"/><rect x="553.6" y="191.0" width="8" height="8"/><rect x="567.7" y="191.0" width="8" height="8"/><rect x="581.9" y="191.0" width="8" height="8"/><rect x="596.0" y="191.0" width="8" height="8"/><rect x="610.1" y="191.0" width="8" height="8"/><rect x="624.3" y="191.0" width="8" height="8"/><rect x="638.4" y="191.0" width="8" height="8"/><rect x="652.6" y="191.0" width="8" height="8"/><rect x="666.7" y="191.0" width="8" height="8"/><rect x="680.9" y="191.0" width="8" height="8"/><rect x="695.0" y="191.0" width="8" height="8"/><rect x="709.2" y="191.0" width="8" height="8"/><rect x="723.3" y="191.0" width="8" height="8"/><rect x="737.5" y="191.0" width="8" height="8"/><rect x="751.6" y="191.0" width="8" height="8"/><rect x="765.8" y="191.0" width="8" height="8"/><rect x="779.9" y="191.0" width="8" height="8"/><rect x="794.0" y="191.0" width="8" height="8"/><rect x="808.2" y="191.0" width="8" height="8"/><rect x="822.3" y="191.0" width="8" height="8"/><rect x="836.5" y="191.0" width="8" height="8"/><rect x="850.6" y="191.0" width="8" height="8"/><rect x="864.8" y="191.0" width="8" height="8"/><rect x="878.9" y="191.0" width="8" height="8"/><rect x="921.0" y="232.5" width="8" height="8"/><rect x="921.0" y="245.4" width="8" height="8"/><rect x="921.0" y="258.3" width="8" height="8"/><rect x="921.0" y="271.2" width="8" height="8"/><rect x="921.0" y="284.1" width="8" height="8"/><rect x="921.0" y="297.0" width="8" height="8"/><rect x="921.0" y="310.0" width="8" height="8"/><rect x="921.0" y="322.9" width="8" height="8"/><rect x="921.0" y="335.8" width="8" height="8"/><rect x="921.0" y="348.7" width="8" height="8"/><rect x="921.0" y="361.6" width="8" height="8"/><rect x="921.0" y="374.5" width="8" height="8"/><rect x="921.0" y="387.5" width="8" height="8"/><rect x="921.0" y="400.4" width="8" height="8"/><rect x="921.0" y="413.3" width="8" height="8"/><rect x="921.0" y="426.2" width="8" height="8"/><rect x="921.0" y="439.1" width="8" height="8"/><rect x="921.0" y="452.0" width="8" height="8"/><rect x="921.0" y="465.0" width="8" height="8"/><rect x="921.0" y="477.9" width="8" height="8"/><rect x="921.0" y="490.8" width="8" height="8"/><rect x="921.0" y="503.7" width="8" height="8"/><rect x="921.0" y="516.6" width="8" height="8"/><rect x="921.0" y="529.5" width="8" height="8"/><rect x="313.1" y="571.0" width="8" height="8"/><rect x="327.2" y="571.0" width="8" height="8"/><rect x="341.4" y="571.0" width="8" height="8"/><rect x="355.5" y="571.0" width="8" height="8"/><rect x="369.7" y="571.0" width="8" height="8"/><rect x="383.8" y="571.0" width="8" height="8"/><rect x="398.0" y="571.0" width="8" height="8"/><rect x="412.1" y="571.0" width="8" height="8"/><rect x="426.2" y="571.0" width="8" height="8"/><rect x="440.4" y="571.0" width="8" height="8"/><rect x="454.5" y="571.0" width="8" height="8"/><rect x="468.7" y="571.0" width="8" height="8"/><rect x="482.8" y="571.0" width="8" height="8"/><rect x="497.0" y="571.0" width="8" height="8"/><rect x="511.1" y="571.0" width="8" height="8"/><rect x="525.3" y="571.0" width="8" height="8"/><rect x="539.4" y="571.0" width="8" height="8"/><rect x="553.6" y="571.0" width="8" height="8"/><rect x="567.7" y="571.0" width="8" height="8"/><rect x="581.9" y="571.0" width="8" height="8"/><rect x="596.0" y="571.0" width="8" height="8"/><rect x="610.1" y="571.0" width="8" height="8"/><rect x="624.3" y="571.0" width="8" height="8"/><rect x="638.4" y="571.0" width="8" height="8"/><rect x="652.6" y="571.0" width="8" height="8"/><rect x="666.7" y="571.0" width="8" height="8"/><rect x="680.9" y="571.0" width="8" height="8"/><rect x="695.0" y="571.0" width="8" height="8"/><rect x="709.2" y="571.0" width="8" height="8"/><rect x="723.3" y="571.0" width="8" height="8"/><rect x="737.5" y="571.0" width="8" height="8"/><rect x="751.6" y="571.0" width="8" height="8"/><rect x="765.8" y="571.0" width="8" height="8"/><rect x="779.9" y="571.0" width="8" height="8"/><rect x="794.0" y="571.0" width="8" height="8"/><rect x="808.2" y="571.0" width="8" height="8"/><rect x="822.3" y="571.0" width="8" height="8"/><rect x="836.5" y="571.0" width="8" height="8"/><rect x="850.6" y="571.0" width="8" height="8"/><rect x="864.8" y="571.0" width="8" height="8"/><rect x="878.9" y="571.0" width="8" height="8"/><rect x="271.0" y="232.5" width="8" height="8"/><rect x="271.0" y="245.4" width="8" height="8"/><rect x="271.0" y="258.3" width="8" height="8"/><rect x="271.0" y="271.2" width="8" height="8"/><rect x="271.0" y="284.1" width="8" height="8"/><rect x="271.0" y="297.0" width="8" height="8"/><rect x="271.0" y="310.0" width="8" height="8"/><rect x="271.0" y="322.9" width="8" height="8"/><rect x="271.0" y="335.8" width="8" height="8"/><rect x="271.0" y="348.7" width="8" height="8"/><rect x="271.0" y="361.6" width="8" height="8"/><rect x="271.0" y="374.5" width="8" height="8"/><rect x="271.0" y="387.5" width="8" height="8"/><rect x="271.0" y="400.4" width="8" height="8"/><rect x="271.0" y="413.3" width="8" height="8"/><rect x="271.0" y="426.2" width="8" height="8"/><rect x="271.0" y="439.1" width="8" height="8"/><rect x="271.0" y="452.0" width="8" height="8"/><rect x="271.0" y="465.0" width="8" height="8"/><rect x="271.0" y="477.9" width="8" height="8"/><rect x="271.0" y="490.8" width="8" height="8"/><rect x="271.0" y="503.7" width="8" height="8"/><rect x="271.0" y="516.6" width="8" height="8"/><rect x="271.0" y="529.5" width="8" height="8"/></g>
+  <g stroke="#8a5a00" stroke-width="3" fill="none"><path marker-end="url(#pfeil)" d="M480 250H720"/><path marker-end="url(#pfeil)" d="M872 310V460"/><path marker-end="url(#pfeil)" d="M720 520H480"/><path marker-end="url(#pfeil)" d="M328 460V310"/></g>
+  <g font-size="17" text-anchor="middle"><text x="600" y="274">41 LEDs</text><text x="600" y="506">41 LEDs</text><text x="862" y="390" text-anchor="end">24 LEDs</text><text x="338" y="390" text-anchor="start">24 LEDs</text></g>
+  <!-- Draehte an den Ecken -->
+  <path d="M890 187H914Q933 187 933 206V230" stroke="#d62839" stroke-width="5" fill="none"/>
+  <path d="M933 540V564Q933 583 914 583H890" stroke="#d62839" stroke-width="5" fill="none"/>
+  <path d="M310 583H286Q267 583 267 564V540" stroke="#d62839" stroke-width="5" fill="none"/>
+  <path d="M310 187H190" stroke="#d62839" stroke-width="5" fill="none"/>
+  <path d="M890 195H914Q925 195 925 206V230" stroke="#1a936f" stroke-width="5" fill="none"/>
+  <path d="M925 540V564Q925 575 914 575H890" stroke="#1a936f" stroke-width="5" fill="none"/>
+  <path d="M310 575H286Q275 575 275 564V540" stroke="#1a936f" stroke-width="5" fill="none"/>
+  <path d="M310 195H190" stroke="#1a936f" stroke-width="5" fill="none"/>
+  <path d="M890 203H914Q917 203 917 206V230" stroke="#3b4754" stroke-width="6.5" fill="none"/>
+  <path d="M890 203H914Q917 203 917 206V230" stroke="#ffffff" stroke-width="3.5" fill="none"/>
+  <path d="M917 540V564Q917 567 914 567H890" stroke="#3b4754" stroke-width="6.5" fill="none"/>
+  <path d="M917 540V564Q917 567 914 567H890" stroke="#ffffff" stroke-width="3.5" fill="none"/>
+  <path d="M310 567H286Q283 567 283 564V540" stroke="#3b4754" stroke-width="6.5" fill="none"/>
+  <path d="M310 567H286Q283 567 283 564V540" stroke="#ffffff" stroke-width="3.5" fill="none"/>
+  <path d="M310 203H190" stroke="#3b4754" stroke-width="6.5" fill="none"/>
+  <path d="M310 203H190" stroke="#ffffff" stroke-width="3.5" fill="none"/>
+
+  <!-- Anfang und Ende -->
+  <rect x="50" y="160" width="140" height="70" rx="8" fill="#2b3440"/>
+  <text x="120" y="190" font-size="17" fill="#ffffff" text-anchor="middle">3-poliger</text><text x="120" y="212" font-size="17" fill="#ffffff" text-anchor="middle">Stecker</text>
+  <text x="50" y="255" font-size="17" font-weight="700">Anfang</text>
+  <text x="50" y="278" font-size="16" fill="#52606d">Weiter geht es im</text><text x="50" y="299" font-size="16" fill="#52606d">Anschlussplan</text>
+  <path d="M206 352L268 243" stroke="#52606d" stroke-width="2" fill="none"/>
+  <text x="50" y="358" font-size="17" font-weight="700">Ende</text><text x="50" y="381" font-size="16" fill="#52606d">Hier nichts mit dem</text><text x="50" y="402" font-size="16" fill="#52606d">Anfang verbinden</text>
+
+  <!-- Loetstellen -->
+  <g font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <g fill="#d62839"><circle cx="966" cy="154" r="18"/><circle cx="966" cy="616" r="18"/><circle cx="234" cy="616" r="18"/></g>
+    <text x="966" y="161">A</text><text x="966" y="623">B</text><text x="234" y="623">C</text>
+  </g>
+
+  <!-- Detail einer Loetstelle -->
+  <rect x="1010" y="130" width="450" height="490" rx="12" fill="#ffffff" stroke="#cbd2d9" stroke-width="2"/>
+  <text x="1034" y="168" font-size="20" font-weight="700">Lötstelle im Detail (Ecke A)</text>
+  <g fill="#1f2933"><rect x="1030" y="205" width="170" height="120"/><rect x="1290" y="420" width="120" height="180"/></g>
+  <g fill="#ffffff" stroke="#9aa5b1" stroke-width="2"><rect x="1044" y="240" width="50" height="50" rx="3"/><rect x="1325" y="520" width="50" height="50" rx="3"/></g>
+  <g fill="#ffe9b0"><circle cx="1069" cy="265" r="16"/><circle cx="1350" cy="545" r="16"/></g>
+  <g stroke="#ffffff" stroke-width="2.5"><path marker-end="url(#hell)" d="M1046 311H1088"/><path marker-end="url(#hell)" d="M1307 528V566"/></g>
+  <g fill="#d99a4e"><rect x="1168" y="216" width="32" height="22"/><rect x="1168" y="254" width="32" height="22"/><rect x="1168" y="292" width="32" height="22"/><rect x="1301" y="420" width="22" height="32"/><rect x="1339" y="420" width="22" height="32"/><rect x="1377" y="420" width="22" height="32"/></g>
+  <g font-size="15" font-weight="700" fill="#ffffff"><g text-anchor="end"><text x="1162" y="232">5V</text><text x="1162" y="270">DO</text><text x="1162" y="308">GND</text></g><g text-anchor="middle"><text x="1312" y="472">GND</text><text x="1350" y="472">DI</text><text x="1388" y="472">5V</text></g></g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M1184 227H1358Q1388 227 1388 257V436" stroke="#d62839" stroke-width="8"/>
+    <path d="M1184 265H1320Q1350 265 1350 295V436" stroke="#1a936f" stroke-width="8"/>
+    <path d="M1184 303H1282Q1312 303 1312 333V436" stroke="#3b4754" stroke-width="10"/><path d="M1184 303H1282Q1312 303 1312 333V436" stroke="#ffffff" stroke-width="6"/>
+  </g>
+  <g fill="#aeb7c0" stroke="#7b8794" stroke-width="1.5"><circle cx="1184" cy="227" r="9"/><circle cx="1184" cy="265" r="9"/><circle cx="1184" cy="303" r="9"/><circle cx="1312" cy="436" r="9"/><circle cx="1350" cy="436" r="9"/><circle cx="1388" cy="436" r="9"/></g>
+  <g font-size="16"><text x="1034" y="368">Immer gleich auf gleich:</text><text x="1034" y="394">5 V an 5 V</text><text x="1034" y="418">Daten: DO an DI</text><text x="1034" y="442">GND an GND</text></g>
+  <g font-size="15" fill="#52606d"><text x="1034" y="488">Es gilt der Aufdruck auf</text><text x="1034" y="508">deinem Streifen. Die</text><text x="1034" y="528">Reihenfolge der Felder</text><text x="1034" y="548">kann anders sein.</text></g>
+
+  <!-- Befestigen -->
+  <text x="50" y="690" font-size="22" font-weight="700">So befestigst du den Streifen</text>
+  <g font-size="18">
+    <g fill="#2b3440"><circle cx="64" cy="722" r="14"/><circle cx="64" cy="758" r="14"/><circle cx="64" cy="794" r="14"/><circle cx="64" cy="830" r="14"/><circle cx="64" cy="866" r="14"/><circle cx="64" cy="902" r="14"/></g>
+    <g fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle"><text x="64" y="728">1</text><text x="64" y="764">2</text><text x="64" y="800">3</text><text x="64" y="836">4</text><text x="64" y="872">5</text><text x="64" y="908">6</text></g>
+    <text x="90" y="728">Rückseite mit Alkohol abwischen und trocknen lassen.</text>
+    <text x="90" y="764">Streifen erst lose anlegen. Nur an den Linien zwischen den LEDs schneiden.</text>
+    <text x="90" y="800">Alle vier Stücke so drehen, dass die aufgedruckten Pfeile in Laufrichtung zeigen.</text>
+    <text x="90" y="836">Nah am Rand aufkleben, die LEDs zeigen zur Wand.</text>
+    <text x="90" y="872">Ecken A, B und C verlöten. Vorher Netzteil und USB abziehen.</text>
+    <text x="90" y="908">Drähte festkleben und blanke Stellen isolieren, damit nichts zieht oder sich berührt.</text>
+  </g>
+  <g font-size="17"><path d="M50 952H100" stroke="#d62839" stroke-width="7"/><text x="112" y="958">Rot = 5 V</text><path d="M240 952H290" stroke="#1a936f" stroke-width="7"/><text x="302" y="958">Grün = Daten</text><path d="M450 952H500" stroke="#3b4754" stroke-width="9"/><path d="M451 952H499" stroke="#ffffff" stroke-width="5"/><text x="512" y="958">Weiß = GND (Masse)</text></g>
+
+  <!-- Seitenansicht -->
+  <text x="1010" y="690" font-size="22" font-weight="700">Von der Seite</text>
+  <path d="M1206 734L1400 704V806L1206 744ZM1206 886L1400 814V916L1206 896Z" fill="#ffd978" opacity="0.75"/>
+  <rect x="1400" y="704" width="22" height="212" fill="#9aa5b1"/>
+  <rect x="1172" y="722" width="26" height="186" rx="5" fill="#2b3440"/><rect x="1166" y="728" width="6" height="174" fill="#5aa9e6"/>
+  <g fill="#1f2933"><rect x="1198" y="730" width="5" height="18"/><rect x="1198" y="882" width="5" height="18"/></g><g fill="#ffffff" stroke="#8a5a00" stroke-width="1.5"><rect x="1203" y="734" width="6" height="10"/><rect x="1203" y="886" width="6" height="10"/></g>
+  <path d="M1040 815H1140" stroke="#8a5a00" stroke-width="3" marker-end="url(#pfeil)"/>
+  <g font-size="17"><text x="1040" y="800">Du schaust</text><text x="1185" y="940" text-anchor="middle">Monitor</text><text x="1411" y="940" text-anchor="middle">Wand</text><text x="1300" y="815" text-anchor="middle" fill="#6b4500">Licht</text></g>
+</svg>
