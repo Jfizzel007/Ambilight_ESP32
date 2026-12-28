@@ -4,7 +4,7 @@ Selbst gebautes Ambilight für den PC-Monitor: LEDs hinter dem Bildschirm leucht
 
 ![Monitor mit Farbkreis, die Wand dahinter leuchtet in den Farben des Bildrands](doku/Ambilight.jpg)
 
-> **Stand:** Läuft mit den echten LEDs. Am vorderen USB-Anschluss des PCs stockte die Verbindung gelegentlich, hinten am Mainboard trat das im ersten Test nicht mehr auf. Der Langzeittest läuft noch.
+> **Stand:** Läuft mit den echten LEDs. Am vorderen USB-Anschluss des PCs stockte die Verbindung gelegentlich, hinten am Mainboard läuft sie stabil.
 
 ## Warum selbst gebaut?
 
